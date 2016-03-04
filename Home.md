@@ -1,2 +1,1 @@
-Welcome to the test wiki!
-[[googlelogo.png]]
+Welcome to the test wiki!   ![google](googlelogo.png)
